@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Styled Webpage - CSS Demo</title>
+
+    <!-- ✅ Internal CSS Styling -->
+    <style>
+        body {
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            color: #fff;
+            background-color: #ff6f61;
+            font-size: 36px;
+            font-weight: bold;
+            text-align: center;
+            padding: 20px;
+            text-shadow: 1px 1px 2px #333;
+        }
+
+        .paragraph {
+            color: #2d3436;
+            background-color: #dff9fb;
+            padding: 20px;
+            margin: 20px;
+            border-left: 6px solid #00a8ff;
+            font-size: 18px;
+            border-radius: 10px;
+        }
+
+        .external-box {
+            background-color: #ffeaa7;
+            padding: 20px;
+            margin: 20px;
+            border: 2px dashed #fd79a8;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 18px;
+            font-weight: 600;
+            color: #6c5ce7;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #55efc4;
+            color: #2d3436;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ✅ Inline CSS Example -->
+    <h1 class="header" style="letter-spacing: 2px;">Welcome to My Styled Page</h1>
+
+    <p class="paragraph">
+        This paragraph is styled using <strong>internal CSS</strong>. It uses a custom font, font size,
+        background color, and padding for better readability and appearance.
+    </p>
+
+    <div class="external-box">
+        Although we’re not linking an external CSS file, this section mimics
+        <em>external-style-like formatting</em> and shows how colors and fonts can be applied.
+    </div>
+
+    <footer>
+        © 2025 Stylish Webpage Example | Designed with ❤️ and CSS
+    </footer>
+
+</body>
+</html>
